@@ -17,6 +17,9 @@
 `/home`
 ![Screenshot 2022-12-20 at 12 11 18 PM](https://user-images.githubusercontent.com/43555262/208736619-e7ae8c66-de71-4b51-95e0-364d94184aaf.png)
 
+* interactions on feed
+![Screenshot 2022-12-20 at 12 50 39 PM](https://user-images.githubusercontent.com/43555262/208743704-17e0ca80-21a4-41c0-91b0-278ca0d187b9.png)
+
 `athletes/:athleteId/edit`
 <img width="706" alt="Screenshot 2022-12-20 at 12 28 02 PM" src="https://user-images.githubusercontent.com/43555262/208739684-6159aff4-0a6b-42ca-babf-957903b92630.png">
 
@@ -28,6 +31,22 @@
 
 `/athletes/followers/`
 <img width="1509" alt="Screenshot 2022-12-20 at 12 17 36 PM" src="https://user-images.githubusercontent.com/43555262/208738536-b4910e88-54d9-41a1-a
+
+`/activities/create`
+![Screenshot 2022-12-20 at 12 06 02 PM](https://user-images.githubusercontent.com/43555262/208743331-5ae7ef6d-a00a-4010-a9fd-3f031dfe0010.png)
+
+`/athletes/activites/:activityId`
+* not owner by user
+![Screenshot 2022-12-20 at 12 47 17 PM](https://user-images.githubusercontent.com/43555262/208743432-6a6f0d39-2260-4419-a2a8-fed7bc61ecbf.png)
+
+* owner by user
+![Screenshot 2022-12-20 at 12 47 37 PM](https://user-images.githubusercontent.com/43555262/208743480-4812123e-faeb-40c0-96df-64031d54668a.png)
+
+* comment modal
+![Screenshot 2022-12-20 at 12 47 06 PM](https://user-images.githubusercontent.com/43555262/208743559-6c4a7c02-7e85-4ea5-b9b8-2fadda0fd13e.png)
+
+* delete comment 
+![Screenshot 2022-12-20 at 12 46 57 PM](https://user-images.githubusercontent.com/43555262/208743598-613e8391-2835-42fc-9e39-7bd21dceb077.png)
 
 `/search/athletes`
 ![Screenshot 2022-12-20 at 12 24 26 PM](https://user-images.githubusercontent.com/43555262/208739239-79d40bc4-f5a7-4235-89d8-26bcb50ac455.png)
