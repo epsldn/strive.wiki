@@ -17,10 +17,12 @@
 `/home`
 ![Screenshot 2022-12-20 at 12 11 18 PM](https://user-images.githubusercontent.com/43555262/208736619-e7ae8c66-de71-4b51-95e0-364d94184aaf.png)
 
-* interactions on feed
+* interactions on feed  
+
 ![Screenshot 2022-12-20 at 12 50 39 PM](https://user-images.githubusercontent.com/43555262/208743704-17e0ca80-21a4-41c0-91b0-278ca0d187b9.png)
 
-`athletes/:athleteId/edit`
+`athletes/:athleteId/edit`  
+
 <img width="706" alt="Screenshot 2022-12-20 at 12 28 02 PM" src="https://user-images.githubusercontent.com/43555262/208739684-6159aff4-0a6b-42ca-babf-957903b92630.png">
 
 `/athletes/:athleteId`
