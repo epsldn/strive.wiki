@@ -26,6 +26,10 @@
 
 * I should be able to demo the site if I am curious as to what the experience will be like without having to give up personal information creating a site. 
 
+### Update Info: 
+
+* I should be able to update things like my bio, and location when I go to `/athletes/:userId`
+
 ### Log Out
 
 * I should be able to log out of my account with an easy to access button. Data should not be lost and I should be taken back to the app's home page.
