@@ -15,7 +15,7 @@
 <img width="1509" alt="Screenshot 2022-12-20 at 12 43 38 PM" src="https://user-images.githubusercontent.com/43555262/208742399-bdfbce81-77f2-47f0-95d6-f23ad39c473a.png">
 
 `/home`
-![Screenshot 2022-12-20 at 12 11 18 PM](https://user-images.githubusercontent.com/43555262/208736619-e7ae8c66-de71-4b51-95e0-364d94184aaf.png)
+![Screenshot 2022-12-20 at 2 39 10 PM](https://user-images.githubusercontent.com/43555262/208762073-565e3cee-92a3-4d4f-aced-8a714aca09fd.png)
 
 * interactions on feed  
 
