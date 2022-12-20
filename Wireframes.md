@@ -26,7 +26,8 @@
 <img width="706" alt="Screenshot 2022-12-20 at 12 28 02 PM" src="https://user-images.githubusercontent.com/43555262/208739684-6159aff4-0a6b-42ca-babf-957903b92630.png">
 
 `/athletes/:athleteId`
-![Screenshot 2022-12-20 at 12 08 31 PM](https://user-images.githubusercontent.com/43555262/208736727-e950ad9a-db1a-42c9-b632-fddc285be2f1.png)
+![Screenshot 2022-12-20 at 2 42 11 PM](https://user-images.githubusercontent.com/43555262/208762594-1c778a4a-b821-4eb8-ad71-3ed90364dd03.png)
+
 
 `/athletes/following/`
 <img width="1510" alt="Screenshot 2022-12-20 at 12 17 54 PM" src="https://user-images.githubusercontent.com/43555262/208738564-dcb4e4bd-489d-47ae-9033-f4dd147f05bd.png">
