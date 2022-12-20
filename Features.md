@@ -18,7 +18,7 @@ Strive, a social media app, is a website for users to be able to log and share t
 * Logged in users can delete an activity they created.
 * Logged in users can view other member activity from their feed or in their group feed. 
 
-# 4. Groups
+### .4. Groups
 * Logged in users can create groups by filling out a form explaining details of their group.
 * The user who created the group can update or delete the group.
 * Logged in users can join or leave an existing group
