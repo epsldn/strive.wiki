@@ -1,5 +1,24 @@
+`/landing/`
+![Screenshot 2022-12-20 at 12-29-21 Strava Running Cycling   Hiking App - Train Track   Share](https://user-images.githubusercontent.com/43555262/208739872-d4247f03-464d-4471-bd8f-3417ab8ff672.png)
+
+`/login`
+![Screenshot 2022-12-20 at 12-30-06 Log In Strava](https://user-images.githubusercontent.com/43555262/208740006-9845a09a-9e52-4842-927c-d221280126e1.png)
+
+`/signup`
+* stage 1
+![Screenshot 2022-12-20 at 12-30-44 Create an Account for Cycling and Running Training Log and GPS Bike Routes Strava Register](https://user-images.githubusercontent.com/43555262/208741002-0befd887-2c4f-4753-aa1d-c1771e454d0b.png)
+
+* stage 2
+![Screenshot 2022-12-20 at 12-31-18 Create an Account for Cycling and Running Training Log and GPS Bike Routes Strava Register](https://user-images.githubusercontent.com/43555262/208741044-4ff800af-845c-4e7b-95af-e253e8551cbb.png)
+
+*stage 3
+<img width="1509" alt="Screenshot 2022-12-20 at 12 43 38 PM" src="https://user-images.githubusercontent.com/43555262/208742399-bdfbce81-77f2-47f0-95d6-f23ad39c473a.png">
+
 `/home`
 ![Screenshot 2022-12-20 at 12 11 18 PM](https://user-images.githubusercontent.com/43555262/208736619-e7ae8c66-de71-4b51-95e0-364d94184aaf.png)
+
+`athletes/:athleteId/edit`
+<img width="706" alt="Screenshot 2022-12-20 at 12 28 02 PM" src="https://user-images.githubusercontent.com/43555262/208739684-6159aff4-0a6b-42ca-babf-957903b92630.png">
 
 `/athletes/:athleteId`
 ![Screenshot 2022-12-20 at 12 08 31 PM](https://user-images.githubusercontent.com/43555262/208736727-e950ad9a-db1a-42c9-b632-fddc285be2f1.png)
@@ -8,4 +27,14 @@
 <img width="1510" alt="Screenshot 2022-12-20 at 12 17 54 PM" src="https://user-images.githubusercontent.com/43555262/208738564-dcb4e4bd-489d-47ae-9033-f4dd147f05bd.png">
 
 `/athletes/followers/`
-<img width="1509" alt="Screenshot 2022-12-20 at 12 17 36 PM" src="https://user-images.githubusercontent.com/43555262/208738536-b4910e88-54d9-41a1-ad46-d2b552a40908.png">
+<img width="1509" alt="Screenshot 2022-12-20 at 12 17 36 PM" src="https://user-images.githubusercontent.com/43555262/208738536-b4910e88-54d9-41a1-a
+
+`/search/athletes`
+![Screenshot 2022-12-20 at 12 24 26 PM](https://user-images.githubusercontent.com/43555262/208739239-79d40bc4-f5a7-4235-89d8-26bcb50ac455.png)
+d46-d2b552a40908.png">
+
+`/search/clubs`
+![Screenshot 2022-12-20 at 12 25 19 PM](https://user-images.githubusercontent.com/43555262/208739304-179c947f-991b-4a59-9bc3-e8b2a759f34a.png)
+
+`/search/activities`
+![Screenshot 2022-12-20 at 12 08 00 PM](https://user-images.githubusercontent.com/43555262/208739397-060a80d1-6329-481a-a9f7-f847b0155aba.png)
