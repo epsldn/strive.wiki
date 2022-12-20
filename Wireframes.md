@@ -1,5 +1,5 @@
 `/landing/`
-![Screenshot 2022-12-20 at 12-29-21 Strava Running Cycling   Hiking App - Train Track   Share](https://user-images.githubusercontent.com/43555262/208739872-d4247f03-464d-4471-bd8f-3417ab8ff672.png)
+![Screenshot 2022-12-20 at 12-29-21 Strava Running Cycling   Hiking App - Train Track   Share](https://user-images.githubusercontent.com/43555262/208763261-9fb0d550-0943-4615-a5d8-5dd5598e7934.png)
 
 `/login`
 ![Screenshot 2022-12-20 at 12-30-06 Log In Strava](https://user-images.githubusercontent.com/43555262/208740006-9845a09a-9e52-4842-927c-d221280126e1.png)
