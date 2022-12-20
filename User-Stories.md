@@ -71,7 +71,7 @@
   * When I'm on the `/`, `/activities/:id`, or `/athletes/:id/activities` pages:
     * I can click a trashcan icon to permanently delete an activity I have posted.
 
-### Post Comments
+## Activity Comments
 
 * As a logged in user, I should be able to comment under my own, or other users activities.
   * Commenting should be a straight forward process, making it clear if there are any errors with my comment submission.
@@ -86,7 +86,7 @@
 * As a logged in user, I should be able to delete my own comments.
   * No one should be able to delete my comments except for me or the post owner.
 
-### Groups
+## Groups
 
 * As a logged in user, I should be able to create a group at `/groups/create` so that other users interested in the same activities I am can join.
   * This should be done with an easy to use form that makes it clear if there are errors with my input.
@@ -99,7 +99,7 @@
   * Only the group owner should be able to delete a group
   * Only the group owner and myself should be able to remove me from the group.
 
-### Followers
+## Followers
 
 * As a logged in user, I should be able to follow anyone that I want my navigating to their athlete page at `/athletes/:athleteid` and hitting the follow button.
 
@@ -111,7 +111,7 @@
 
 * As a logged in user, I should be able to unfollow anyone I was previously following.
 
-### Search
+## Search
 
 * As a logged in user, I should be able to search for a specific athlete, group or activity in a search bar. 
    * I should be able to select which i am looking for with a drop down menu next to the search bar.
