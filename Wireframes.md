@@ -33,7 +33,8 @@
 <img width="1510" alt="Screenshot 2022-12-20 at 12 17 54 PM" src="https://user-images.githubusercontent.com/43555262/208738564-dcb4e4bd-489d-47ae-9033-f4dd147f05bd.png">
 
 `/athletes/followers/`
-<img width="1509" alt="Screenshot 2022-12-20 at 12 17 36 PM" src="https://user-images.githubusercontent.com/43555262/208738536-b4910e88-54d9-41a1-a>
+<img width="1509" alt="Screenshot 2022-12-20 at 12 17 36 PM" src="https://user-images.githubusercontent.com/43555262/208763582-67819397-51a0-4eb3-84ff-bf8651158a98.png">
+
 
 `/activities/create`
 ![Screenshot 2022-12-20 at 12 06 02 PM](https://user-images.githubusercontent.com/43555262/208743331-5ae7ef6d-a00a-4010-a9fd-3f031dfe0010.png)
