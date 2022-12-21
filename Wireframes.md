@@ -6,7 +6,7 @@
 
 `/signup`
 * stage 1
-![Screenshot 2022-12-20 at 12-30-44 Create an Account for Cycling and Running Training Log and GPS Bike Routes Strava Register](https://user-images.githubusercontent.com/43555262/208741002-0befd887-2c4f-4753-aa1d-c1771e454d0b.png)
+![Screenshot 2022-12-21 at 11-02-58 Create an Account for Cycling and Running Training Log and GPS Bike Routes Strava Register](https://user-images.githubusercontent.com/43555262/208962605-5d7e9534-5cb6-44f4-bcf6-a74720311a67.png)
 
 * stage 2
 ![Screenshot 2022-12-20 at 12-31-18 Create an Account for Cycling and Running Training Log and GPS Bike Routes Strava Register](https://user-images.githubusercontent.com/43555262/208741044-4ff800af-845c-4e7b-95af-e253e8551cbb.png)
