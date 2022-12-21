@@ -2,7 +2,7 @@
 ![Screenshot 2022-12-20 at 12-29-21 Strava Running Cycling   Hiking App - Train Track   Share](https://user-images.githubusercontent.com/43555262/208763261-9fb0d550-0943-4615-a5d8-5dd5598e7934.png)
 
 `/login`
-![Screenshot 2022-12-21 at 11-00-03 Log In Strava](https://user-images.githubusercontent.com/43555262/208962172-4c6ae91c-1dbd-45f2-8aa2-8fa1197c37d3.png)
+![Screenshot 2022-12-21 at 11-01-47 Log In Strava](https://user-images.githubusercontent.com/43555262/208962357-9ad909ad-7396-45c0-a67f-c33aa1ccbed0.png)
 
 `/signup`
 * stage 1
