@@ -86,18 +86,18 @@
 * As a logged in user, I should be able to delete my own comments.
   * No one should be able to delete my comments except for me or the post owner.
 
-## Groups
+## Clubs
 
-* As a logged in user, I should be able to create a group at `/groups/create` so that other users interested in the same activities I am can join.
+* As a logged in user, I should be able to create a club at `/clubs/create` so that other users interested in the same activities I am can join.
   * This should be done with an easy to use form that makes it clear if there are errors with my input.
-  * Any logged in user should be able to join my group
+  * Any logged in user should be able to join my club
 
-* As a logged in user, I should be able to edit any information including images for my group.
+* As a logged in user, I should be able to edit any information including images for my club.
   * Updating my group details shouldn't make me input every form detail over from scratch, previous information should still be there.
 
-* As a logged in user, I should be able to delete any group that I own, or join any group that I am part in `/athletes/:athleteId/groups/
-  * Only the group owner should be able to delete a group
-  * Only the group owner and myself should be able to remove me from the group.
+* As a logged in user, I should be able to delete any club that I own, or leave any group that I am part in `/athletes/:athleteId/groups/
+  * Only the club owner should be able to delete a club
+  * Only the club owner and myself should be able to remove me from the club.
 
 ## Followers
 
